@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<!-- saved from url=(0044)file:///C:/Users/sai/Desktop/index.html.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Avantika ❤️</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif}
+body{
+  min-height:100vh;
+  background:radial-gradient(circle at bottom,#0a1a2f,#01040a 70%);
+  display:flex;align-items:center;justify-content:center;
+  overflow:hidden;color:#fff
+}
+
+/* STARRY SKY */
+body::before{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(1px 1px at 10% 20%,#fff,transparent),
+    radial-gradient(1px 1px at 30% 80%,#fff,transparent),
+    radial-gradient(1px 1px at 60% 40%,#fff,transparent),
+    radial-gradient(1px 1px at 80% 15%,#fff,transparent),
+    radial-gradient(1px 1px at 90% 70%,#fff,transparent);
+  background-size:200px 200px;
+  animation:twinkle 8s infinite alternate
+}
+@keyframes twinkle{to{opacity:.6}}
+
+.card{
+  position:relative;z-index:5;
+  width:95%;max-width:470px;
+  background:rgba(255,255,255,.14);
+  backdrop-filter:blur(14px);
+  border-radius:30px;padding:36px;text-align:center;
+  box-shadow:0 30px 70px rgba(0,0,0,.7)
+}
+
+h1{font-size:2.5rem}
+h2{font-weight:400;margin-bottom:10px}
+.names{margin:12px 0 18px;font-size:1.1rem}
+button{
+  padding:14px 36px;border:none;border-radius:30px;
+  background:#fff;color:#ff4d6d;font-size:1rem;
+  cursor:pointer;margin-top:22px
+}
+.step{display:none;margin-top:22px}
+
+/* REALISTIC ROUND CAKE */
+.cake{width:210px;height:150px;margin:0 auto;position:relative}
+.cake-base{position:absolute;bottom:0;width:100%;height:95px;background:linear-gradient(#3a1d0b,#6f3b14);border-radius:22px}
+.cake-top{position:absolute;bottom:85px;width:100%;height:45px;background:linear-gradient(#4a260d,#7b4520);border-radius:22px}
+.cake-icing{position:absolute;bottom:80px;width:100%;height:18px;background:#2a1408;border-radius:0 0 22px 22px}
+
+/* MULTIPLE CANDLES */
+.candles{position:absolute;top:-35px;left:50%;transform:translateX(-50%);display:flex;gap:14px}
+.candle{width:10px;height:32px;background:#ffd166;border-radius:6px;position:relative}
+.flame{width:10px;height:10px;position:absolute;top:-10px;left:0;background:radial-gradient(circle,#fff,#ff9800,#ff5722);border-radius:50%;animation:flicker 1s infinite}
+@keyframes flicker{0%,100%{opacity:1}50%{opacity:.4}}
+
+/* BALLOONS */
+.balloons{display:flex;justify-content:center;gap:22px;margin-top:10px}
+.balloon{width:46px;height:62px;border-radius:50% 50% 45% 45%;position:relative;animation:float 3s ease-in-out infinite}
+.balloon:after{content:"";width:2px;height:42px;background:#fff;position:absolute;bottom:-42px;left:50%}
+.red{background:radial-gradient(circle at 30% 30%,#ffb3b3,#ff2e2e)}
+.blue{background:radial-gradient(circle at 30% 30%,#bde0fe,#3a86ff)}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-26px)}}
+
+/* BIG NOTE */
+.big-note{background:rgba(255,255,255,.22);border-radius:28px;padding:30px;font-size:1.05rem;line-height:1.85}
+
+/* FIREWORKS */
+.fireworks{position:fixed;inset:0;pointer-events:none;z-index:1}
+.rocket{position:absolute;bottom:0;width:3px;height:30px;background:white;animation:launch 1.6s linear forwards}
+@keyframes launch{to{transform:translateY(-75vh)}}
+.spark{position:absolute;width:4px;height:4px;border-radius:50%;background:white;animation:explode 1.8s ease-out forwards}
+@keyframes explode{to{transform:translate(var(--x),var(--y)) scale(1.2);opacity:0}}
+
+/* NAME IN SKY */
+.name-sky{position:fixed;top:25%;width:100%;text-align:center;font-size:3rem;font-weight:600;letter-spacing:4px;color:white;opacity:0;animation:nameGlow 4s ease forwards}
+@keyframes nameGlow{0%{opacity:0;transform:scale(.5)}40%{opacity:1}100%{opacity:.85}}
+
+/* PHOTO */
+.photo{width:120px;height:120px;border-radius:50%;margin:15px auto;object-fit:cover;border:4px solid #fff}
+</style>
+</head>
+<body>
+
+<div class="card">
+  <h1>Happy Birthday</h1>
+  <h2>My Love</h2>
+  <div class="names">Avantika · Baby · Bebo</div>
+  <p>Tonight the sky celebrates you ✨</p>
+
+  <button id="start" onclick="nextStep()">Begin 🎁</button>
+
+  <div class="step" id="s1">
+    <div class="cake">
+      <div class="cake-base"></div>
+      <div class="cake-icing"></div>
+      <div class="cake-top"></div>
+      <div class="candles">
+        <div class="candle"><div class="flame"></div></div>
+        <div class="candle"><div class="flame"></div></div>
+        <div class="candle"><div class="flame"></div></div>
+        <div class="candle"><div class="flame"></div></div>
+        <div class="candle"><div class="flame"></div></div>
+      </div>
+    </div>
+    <p>A chocolate cake baked with my whole heart 🎂</p>
+    <button onclick="nextStep()">Cut Cake 🍰</button>
+  </div>
+
+  <div class="step" id="s2">
+    <div class="balloons">
+      <div class="balloon red"></div>
+      <div class="balloon blue"></div>
+      <div class="balloon red"></div>
+      <div class="balloon blue"></div>
+    </div>
+    <p>Red &amp; blue balloons floating with my love 🎈</p>
+    <button onclick="nextStep()">Look at the Sky 🎆</button>
+  </div>
+
+  <div class="step" id="s3">
+    <div class="big-note">
+      💖✨ Happy Birthday my beautiful Avantika ✨💖<br><br>
+      Under this sky full of stars and fireworks, I want you to feel how deeply loved you are 🌌❤️. You are my peace, my happiness, and the most precious part of my life. Every smile of yours lights up my world brighter than any firework ever could 😊✨.
+      <br><br>
+      You are my Baby, my Bebo, my forever 💕🥰. I promise to celebrate your dreams, stand by you in every storm, and love you more with every heartbeat 💞. May this birthday bring you endless joy, laughter, and moments that make your heart feel full 🎂🎉.
+      <br><br>
+      No matter where life takes us, my love for you will always rise higher than the sky ♾️💖
+    </div>
+  </div>
+</div>
+
+<div class="fireworks" id="fireworks"></div>
+<div class="name-sky" id="nameSky">AVANTIKA</div>
+
+<audio id="music" autoplay="" loop="">
+  <source src="https://cdn.pixabay.com/audio/2022/08/02/audio_8840a8c5b7.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+let i=0;const steps=[s1,s2,s3];
+function nextStep(){start.style.display='none';if(i>0)steps[i-1].style.display='none';if(i<steps.length){steps[i].style.display='block';i++;if(i===3)startShow()}}
+
+function startShow(){
+  document.getElementById('nameSky').style.opacity=1;
+  setInterval(()=>launchRocket(),250)
+}
+
+function launchRocket(){
+  const fw=document.getElementById('fireworks');
+  const r=document.createElement('div');
+  r.className='rocket';
+  r.style.left=Math.random()*100+'vw';
+  fw.appendChild(r);
+
+  r.addEventListener('animationend',()=>{
+    const rect=r.getBoundingClientRect();
+    for(let i=0;i<45;i++){
+      const s=document.createElement('div');
+      s.className='spark';
+      s.style.left=rect.left+'px';
+      s.style.top=rect.top+'px';
+      s.style.setProperty('--x',`${Math.random()*160-80}px`);
+      s.style.setProperty('--y',`${Math.random()*160-80}px`);
+      fw.appendChild(s);
+      setTimeout(()=>s.remove(),1800)
+    }
+    r.remove();
+  })
+}
+</script>
+
+
+</body></html>
